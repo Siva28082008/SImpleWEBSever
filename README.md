@@ -1,4 +1,3 @@
-<img width="1914" height="1012" alt="Screenshot 2026-11-28 093109" src="https://github.com/user-attachments/assets/fe8dc8dc-509e-45db-a3a0-21d43ad3cedf" /># SImpleWEBSever
 # EX01 Developing a Simple Webserver
 ## Date:
 28-11-2026
